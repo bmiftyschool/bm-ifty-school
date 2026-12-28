@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="BM IFTY SCHOOL — nurturing young minds in Khalilpur 2, Moulvibazar.">
+<title>BM IFTY SCHOOL | Learn • Grow • Shine</title>
+<style>
+:root{--navy:#102a43;--blue:#174f78;--teal:#159b86;--gold:#e7b64b;--ink:#183247;--muted:#627789;--paper:#f5f8fb;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--white);line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+.top{background:var(--navy);color:#dce8f1;font-size:13px;padding:8px 0}.top .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{position:sticky;top:0;background:#ffffffed;backdrop-filter:blur(12px);z-index:5;border-bottom:1px solid #e7edf2}
+.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px}.mark{width:48px;height:48px;border-radius:14px;background:linear-gradient(145deg,var(--navy),var(--teal));display:grid;place-items:center;color:white;font-weight:800;font-size:17px;box-shadow:0 7px 18px #102a4328}.brand strong{display:block;color:var(--navy);font-size:19px;letter-spacing:.3px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:1.5px}.links{display:flex;align-items:center;gap:21px;font-size:13px;font-weight:700;color:#334e62}.links a:hover{color:var(--teal)}.btn{display:inline-block;background:var(--teal);color:white;padding:12px 19px;border-radius:9px;font-weight:700;font-size:13px;border:0;cursor:pointer}.btn:hover{background:#087d6d}.btn.outline{background:transparent;border:1px solid #ffffff9c;color:white}
+.hero{background:linear-gradient(105deg,#102a43f5 0%,#123d58e8 52%,#0e746bd9 100%),url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1800&q=85') center/cover;color:white;padding:100px 0 94px}
+.hero-inner{max-width:690px}.eyebrow{color:#f4d17a;font-weight:800;letter-spacing:2px;font-size:12px;text-transform:uppercase}.hero h1{font-size:clamp(38px,6vw,65px);line-height:1.08;margin:16px 0}.hero h1 span{color:#f4d17a}.hero p{font-size:17px;color:#e2edf4;max-width:570px;margin:0 0 27px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.hero-note{margin-top:42px;font-size:12px;color:#d3e4ed}
+.stats{margin-top:-30px;position:relative}.stat-grid{display:grid;grid-template-columns:repeat(3,1fr);background:white;border-radius:15px;box-shadow:0 14px 38px #102a4318;padding:22px 15px}.stat{text-align:center;border-right:1px solid #e7edf2}.stat:last-child{border:0}.stat b{display:block;color:var(--navy);font-size:19px}.stat small{color:var(--muted);font-size:12px}
+section{padding:78px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 38px}.kicker{color:var(--teal);font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase}.section-head h2{font-size:clamp(28px,4vw,39px);line-height:1.2;color:var(--navy);margin:9px 0 12px}.section-head p{color:var(--muted);margin:0}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.photo{min-height:380px;border-radius:18px;background:url('https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=1000&q=85') center/cover;position:relative}.photo-tag{position:absolute;bottom:18px;left:18px;background:white;padding:14px 18px;border-radius:10px;box-shadow:0 8px 22px #102a4320}.photo-tag b{display:block;color:var(--navy)}.photo-tag small{color:var(--muted)}.about h2{font-size:34px;line-height:1.2;color:var(--navy);margin:10px 0 16px}.about p{color:var(--muted)}.ticks{padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0}.ticks li:before{content:"✓";color:var(--teal);font-weight:900;margin-right:8px}
+.soft{background:var(--paper)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid #e8eef3;border-radius:14px;padding:25px;box-shadow:0 7px 24px #102a4308}.icon{width:45px;height:45px;border-radius:12px;background:#e8f6f3;color:var(--teal);display:grid;place-items:center;font-size:22px}.card h3{color:var(--navy);margin:15px 0 7px;font-size:18px}.card p{color:var(--muted);font-size:14px;margin:0}
+.program{border-top:3px solid var(--gold)}.program .level{font-size:12px;color:var(--teal);font-weight:800;letter-spacing:1px}.program h3{margin:8px 0}.notice{display:grid;grid-template-columns:1fr 1fr;gap:20px}.notice-box{padding:26px;border-radius:15px;background:var(--navy);color:white}.notice-box h3{margin:0 0 8px}.notice-box p{color:#d3e2eb;font-size:14px}.notice-box.light{background:#eaf5f3;color:var(--navy)}.notice-box.light p{color:#526c78}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:35px}.contact-info{background:var(--navy);color:white;border-radius:16px;padding:30px}.contact-info h3{font-size:24px;margin-top:0}.contact-info p{color:#d2e1ea;font-size:14px}.contact-line{padding:13px 0;border-top:1px solid #ffffff25;font-size:14px}.form{background:var(--paper);border-radius:16px;padding:28px}.form h3{margin:0 0 15px;color:var(--navy)}label{display:block;font-size:12px;font-weight:700;color:#40596b;margin:12px 0 5px}input,select,textarea{width:100%;padding:12px;border:1px solid #d8e2e9;border-radius:8px;background:white;font:inherit;color:var(--ink)}textarea{min-height:90px;resize:vertical}.form small{display:block;color:var(--muted);margin-top:10px;font-size:11px}
+footer{background:#0b2033;color:#c5d5df;padding:30px 0;font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot b{color:white}
+@media(max-width:800px){.links{display:none}.about-grid,.contact-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.hero{padding:75px 0}.photo{min-height:290px}}
+@media(max-width:540px){.cards,.notice{grid-template-columns:1fr}.stat-grid{padding:17px 5px}.stat b{font-size:15px}.stat small{font-size:10px}.ticks{grid-template-columns:1fr 1fr}.hero p{font-size:15px}}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><span>Khalilpur 2, Moulvibazar Sadar, Moulvibazar, Bangladesh</span><span>Learning today. Leading tomorrow.</span></div></div>
+<header><div class="wrap nav">
+<a class="brand" href="#home"><span class="mark">BM</span><span><strong>BM IFTY SCHOOL</strong><small>LEARN • GROW • SHINE</small></span></a>
+<nav class="links"><a href="#about">About</a><a href="#programmes">Programmes</a><a href="#admission">Admission</a><a href="#notice">Notices</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="#admission">Apply for Admission</a>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap"><div class="hero-inner">
+<div class="eyebrow">A place to discover your potential</div>
+<h1>Small steps today.<br><span>Bright futures tomorrow.</span></h1>
+<p>Welcome to BM IFTY SCHOOL — a caring learning community in Moulvibazar, helping children build strong foundations, confidence and curiosity.</p>
+<div class="hero-actions"><a class="btn" href="#admission">Explore Admission</a><a class="btn outline" href="#about">Discover Our School</a></div>
+<div class="hero-note">PRE-PRIMARY & PRIMARY EDUCATION · NURSERY TO CLASS FIVE</div>
+</div></div></section>
+<div class="wrap stats"><div class="stat-grid"><div class="stat"><b>Nursery – Class 5</b><small>Primary learning journey</small></div><div class="stat"><b>Two pathways</b><small>Bangladesh & Cambridge-oriented</small></div><div class="stat"><b>Child-centred</b><small>Care, confidence and growth</small></div></div></div>
+<section id="about"><div class="wrap about-grid"><div class="photo"><div class="photo-tag"><b>Every child matters</b><small>Growing together, every day</small></div></div><div class="about"><div class="kicker">Welcome to BM IFTY</div><h2>Learning with purpose. Growing with confidence.</h2><p>BM IFTY SCHOOL is a primary school based in Khalilpur 2, Moulvibazar Sadar. We aim to provide a supportive and engaging environment where every child can develop knowledge, good character and a love of learning.</p><p>Our goal is to work in partnership with families and help learners become thoughtful, capable and responsible young people.</p><ul class="ticks"><li>Strong foundations</li><li>Positive values</li><li>Creative learning</li><li>Individual care</li></ul><a class="btn" href="#contact">Get in touch</a></div></div></section>
+<section class="soft" id="programmes"><div class="wrap"><div class="section-head"><div class="kicker">Our learning pathways</div><h2>A strong start for every learner</h2><p>Learning options for children from the early years through primary school.</p></div><div class="cards">
+<div class="card program"><div class="level">EARLY YEARS</div><h3>Nursery & Kindergarten</h3><p>Play-based foundations that encourage language, numeracy, communication and social development.</p></div>
+<div class="card program"><div class="level">PRIMARY</div><h3>Classes 1–5</h3><p>Age-appropriate learning that builds literacy, numeracy, curiosity and independent thinking.</p></div>
+<div class="card program"><div class="level">LEARNING APPROACH</div><h3>Bangladesh & Cambridge</h3><p>We plan to offer Bangladesh curriculum and Cambridge pathway options, subject to programme availability and required approvals.</p></div>
+</div></div></section>
+<section><div class="wrap"><div class="section-head"><div class="kicker">Why choose us</div><h2>More than lessons</h2><p>A positive school experience helps children thrive in and beyond the classroom.</p></div><div class="cards">
+<div class="card"><div class="icon">✦</div><h3>Supportive environment</h3><p>A welcoming atmosphere where children feel safe, respected and encouraged.</p></div>
+<div class="card"><div class="icon">◎</div><h3>Whole-child development</h3><p>Attention to learning, creativity, communication, confidence and character.</p></div>
+<div class="card"><div class="icon">⌂</div><h3>Family partnership</h3><p>Working with parents and guardians to support each child's progress.</p></div>
+</div></div></section>
+<section class="soft" id="admission"><div class="wrap"><div class="section-head"><div class="kicker">Join our school</div><h2>Admissions</h2><p>We welcome enquiries from parents and guardians seeking a caring primary learning environment.</p></div><div class="notice">
+<div class="notice-box"><h3>Start an admission enquiry</h3><p>Contact the school to learn about available classes, admission requirements, fees and the application process.</p><a class="btn" href="#contact">Contact the school</a></div>
+<div class="notice-box light"><h3>Classes available</h3><p>Nursery / Shishu Class through Class Five. Please contact the school to confirm current vacancies and programme details.</p><b>We look forward to meeting your family.</b></div>
+</div></div></section>
+<section id="notice"><div class="wrap"><div class="section-head"><div class="kicker">Stay informed</div><h2>Notice board</h2><p>Important school updates will be shared here.</p></div><div class="card"><h3>School announcements</h3><p>Admission notices, examination schedules, holidays and other updates will be published on this page. Please contact the school office for the latest information.</p></div></div></section>
+<section class="soft" id="contact"><div class="wrap"><div class="section-head"><div class="kicker">We are here to help</div><h2>Contact BM IFTY SCHOOL</h2><p>Have a question about admission or our learning programmes? Get in touch.</p></div><div class="contact-grid">
+<div class="contact-info"><h3>Visit or contact us</h3><p>We would be happy to hear from parents and guardians.</p><div class="contact-line">📍 Khalilpur 2, Moulvibazar Sadar, Moulvibazar, Bangladesh</div><div class="contact-line">✉ School email: To be added</div><div class="contact-line">☎ Phone: To be added</div><div class="contact-line">🌐 Website: BM IFTY SCHOOL</div></div>
+<form class="form" onsubmit="event.preventDefault();alert('Thank you. This demo form is not connected yet. Please contact the school directly.');"><h3>Send an enquiry</h3><label for="parent">Parent / Guardian name</label><input id="parent" required placeholder="Your name"><label for="student">Student name</label><input id="student" placeholder="Student name"><label for="class">Class of interest</label><select id="class"><option>Nursery / Shishu Class</option><option>Class 1</option><option>Class 2</option><option>Class 3</option><option>Class 4</option><option>Class 5</option></select><label for="phone">Phone number</label><input id="phone" required type="tel" placeholder="01XXXXXXXXX"><label for="message">Your message</label><textarea id="message" placeholder="How can we help?"></textarea><button class="btn" type="submit">Submit enquiry</button><small>Demo form: it is not yet connected to an inbox. Add the school's Gmail or a Google Form before publishing for real enquiries.</small></form>
+</div></div></section>
+</main>
+<footer><div class="wrap foot"><div><b>BM IFTY SCHOOL</b><br>Learn • Grow • Shine</div><div>Khalilpur 2, Moulvibazar Sadar, Moulvibazar, Bangladesh</div><div>© <span id="year"></span> BM IFTY SCHOOL. All rights reserved.</div></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
