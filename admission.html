@@ -18,4 +18,57 @@
 <div class="notice">স্কুল কর্তৃপক্ষের কাছে পেমেন্ট যাচাই না হওয়া পর্যন্ত আবেদন Paid হবে না। যাচাইয়ের পরই PDF ডাউনলোড চালু করা হবে।</div><button type="button" disabled>আবেদন জমা দিন — সার্ভার যুক্ত হলে চালু হবে</button></section></form></main>
 <footer>© 2027 BM IFTY SCHOOL · All rights reserved.</footer>
 <script>const fees={"L-A1":775,"L-A2":575,"L-B1":590,"L-B2":560};document.getElementById("level").addEventListener("change",function(){document.getElementById("fee").textContent=this.value?"৳"+fees[this.value]:"৳—"});</script>
+
+<script>
+const API_URL = "https://script.google.com/macros/s/AKfycbxPyDX0tFa7MkVZFCNxXDdz0f3Imp5Ck-t5hT6L7sBknEnGN3ZvzLfyhu3UxyVHh81j/exec";
+
+const form = document.querySelector("form");
+const btn = form.querySelector('button[type="button"]');
+btn.disabled = false;
+
+btn.addEventListener("click", async function () {
+  if (!form.reportValidity()) return;
+
+  const inputs = [...form.querySelectorAll("input")];
+  const level = document.getElementById("level").value;
+  const fees = {"L-A1":775,"L-A2":575,"L-B1":590,"L-B2":560};
+
+  const data = {
+    action: "submit",
+    studentName: inputs[0].value,
+    nameEnglish: "",
+    dob: inputs[1].value,
+    gender: "",
+    level: level,
+    fee: fees[level],
+    fatherName: inputs[3].value,
+    motherName: inputs[4].value,
+    phone: inputs[5].value,
+    address: inputs[6].value,
+    paymentMethod: form.querySelector('input[name="method"]:checked')?.value || "",
+    senderPhone: inputs[10].value,
+    transactionId: inputs[11].value,
+    paymentDate: ""
+  };
+
+  btn.disabled = true;
+  btn.textContent = "আবেদন পাঠানো হচ্ছে...";
+
+  try {
+    await fetch(API_URL, {
+      method: "POST",
+      mode: "no-cors",
+      headers: {"Content-Type": "text/plain;charset=utf-8"},
+      body: JSON.stringify(data)
+    });
+
+    alert("আবেদন পাঠানোর অনুরোধ করা হয়েছে। অফিসে যোগাযোগ করে জমা নিশ্চিত করুন।");
+  } catch (error) {
+    alert("সংযোগে সমস্যা হয়েছে। আবার চেষ্টা করুন।");
+  }
+
+  btn.disabled = false;
+  btn.textContent = "আবেদন জমা দিন";
+});
+</script>
 </body></html>
