@@ -5,6 +5,52 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="BM IFTY SCHOOL — Educating Minds, Building Futures. Khalilpur 2, Moulvibazar.">
 <title>BM IFTY SCHOOL | Learn • Grow • Shine</title>
+
+.management-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+.management-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  text-align: center;
+  border: 1px solid #e5edf2;
+  box-shadow: 0 8px 24px #102a4312;
+}
+.management-card img,
+.photo-placeholder {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  display: block;
+}
+.photo-placeholder {
+  background: #eaf0f4;
+  color: #526879;
+  display: grid;
+  place-items: center;
+  font-weight: bold;
+}
+.management-card h3 {
+  color: #102a43;
+  margin: 15px 5px 3px;
+}
+.management-card p {
+  color: #159b86;
+  font-weight: bold;
+  margin: 0 5px 18px;
+}
+@media(max-width:700px) {
+  .management-grid {
+    grid-template-columns: 1fr;
+  }
+  .management-card img,
+  .photo-placeholder {
+    height: 300px;
+  }
+}
 <style>
 :root{--navy:#102a43;--blue:#174f78;--teal:#159b86;--gold:#e7b64b;--ink:#183247;--muted:#627789;--paper:#f5f8fb;--white:#fff}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--white);line-height:1.6}
